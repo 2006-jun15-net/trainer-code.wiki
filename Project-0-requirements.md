@@ -11,12 +11,12 @@ Jun 15 2020 Arlington .NET / Nick Escalona
 * input validation
 * exception handling
 * persistent data; no prices, customers, order history, etc. hardcoded in C#
+* deserialize data from disk
+* serialize data to disk
 * (optional: order history can be sorted by earliest, latest, cheapest, most expensive)
 * (optional: get a suggested order for a customer based on his order history)
 * (optional: display some statistics based on order history)
 * (optional: asynchronous network & file I/O)
-* (optional: deserialize data from disk) [now optional]
-* (optional: serialize data to disk) [now optional]
 
 ## design
 * don't use public fields
