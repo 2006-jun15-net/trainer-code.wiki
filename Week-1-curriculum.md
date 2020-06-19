@@ -7,7 +7,7 @@
 - Common Language Infrastructure
 (CLI, Standard Libraries, BCL, CIL, CLR, CTS, JIT, VES, CoreFx)
 - Source control concepts
-(CVCS, DVCS, Git branch, Git remote, index/staging area)
+(CVCS, DVCS, Git remote, index/staging area)
 - Garbage collection
 (Managed, Unmanaged, IDisposable, Using statement)
 - Data types
@@ -31,10 +31,14 @@
 (Try, Catch, Finally, Throw, Custom Exceptions)
 - Testing
 (Unit Testing, XUnit, Fact, Theory, Test Driven Development)
-- Logging
 - SOLID
 (Single Responsibility, Open Closed, Liskov Substitution, Interface Segregation, Dependency Inversion)
-- Delegates
-(Action, Func, Event, Lambda, LINQ)
 - Multithreading
 (Async, Await, Task, Thread)
+
+Delayed to next week's material
+
+- Delegates
+(Action, Func, Event, Lambda, LINQ)
+- Logging
+- Git branch
