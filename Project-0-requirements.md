@@ -15,7 +15,7 @@ Jun 15 2020 Arlington .NET / Nick Escalona
 * (optional: get a suggested order for a customer based on his order history)
 * (optional: display some statistics based on order history)
 * (optional: asynchronous network & file I/O)
-* (optional: logging of exceptions, EF SQL commands, and other events to a file)
+* (optional: logging of exceptions, EF SQL commands, and other events to a file) [new]
 * (optional: deserialize data from disk) [now optional]
 * (optional: serialize data to disk) [now optional]
 
