@@ -47,6 +47,8 @@ CSS: https://developer.mozilla.org/en-US/docs/Web/CSS
 HTTP: https://developer.mozilla.org/en-US/docs/Web/HTTP
 
 MVC crash course:
+- overview
+    - https://docs.microsoft.com/en-us/aspnet/core/mvc/overview
 - model, view, controller 
     - https://docs.microsoft.com/en-us/aspnet/core/mvc/views
     - https://docs.microsoft.com/en-us/aspnet/core/mvc/controllers
