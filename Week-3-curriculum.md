@@ -22,22 +22,25 @@
     - Model
     (DataAnnotations, viewmodel)
     - View
-    (Razor, strongly-typed, weakly-typed, Layout, ViewData, ViewBag, TempData, partial views)
+    (Razor, strongly-typed, weakly-typed, Layout, ViewData, ViewBag)
     - Routing
-    (Global, attribute (controller, action), route parameters)
+    (Global, route parameters)
     - Validation
     (Server, client, CSRF, anti-forgery token)
-    - Filters
-    (Authorization, Exception, Resource, Action, Result)
     - Helpers
     (HTML, Tag, Custom)
     - Model binding
     (Route parameters, query string, form data)
     - Dependency injection
     (Singleton, Scoped, Transient, FromServices)
-    - Testing
-    (Mock, Moq, integration testing)
 
+---
+pushed to next week
+- TempData
+- Attribute routing
+- Partial views
+- Filters (Authorization, Exception, Resource, Action, Result)
+- Testing (Mock, Moq, integration testing)
 ---
 
 HTML: https://developer.mozilla.org/en-US/docs/Web/HTML
