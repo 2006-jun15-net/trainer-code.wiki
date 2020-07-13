@@ -19,3 +19,19 @@
     - ES5, ES6, types, scopes, truthy/falsy, loose equality, JSON, prototypes
     - functions
         - arrow, callback, closure, IIFE
+
+---
+
+- WSDL
+  - https://www.guru99.com/wsdl-web-services-description-language.html
+- REST conceptual
+  - https://martinfowler.com/articles/richardsonMaturityModel.html
+  - https://restfulapi.net/
+- REST implementation in ASP.NET Core:
+  - https://docs.microsoft.com/en-us/aspnet/core/web-api
+  - https://docs.microsoft.com/en-us/azure/architecture/best-practices/api-design
+  - https://docs.microsoft.com/en-us/azure/architecture/best-practices/api-implementation
+- SOAP vs REST
+  - https://octoperf.com/blog/2018/03/26/soap-vs-rest/
+- Swagger implementation with ASP.NET Core
+  - https://docs.microsoft.com/en-us/aspnet/core/tutorials/getting-started-with-swashbuckle
