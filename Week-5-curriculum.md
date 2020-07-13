@@ -24,6 +24,8 @@
 
 - WSDL
   - https://www.guru99.com/wsdl-web-services-description-language.html
+- HTTP
+  - https://developer.mozilla.org/en-US/docs/Web/HTTP
 - REST conceptual
   - https://martinfowler.com/articles/richardsonMaturityModel.html
   - https://restfulapi.net/
